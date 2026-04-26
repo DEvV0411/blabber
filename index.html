@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blabber — Comics News</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne+Mono&family=Syne:wght@700;800&family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ══ SPLASH ════════════════════════════════════════ -->
+<div id="splash">
+  <div class="halftone"></div>
+  <div class="splash-word">BLABBER</div>
+  <div class="splash-sub">News for the culture</div>
+  <div class="splash-bar"></div>
+</div>
+
+<!-- ══ HOME PAGE ══════════════════════════════════════ -->
+<div class="page" id="home-page">
+  <nav class="nav">
+    <div class="nav-logo">blabber<span></span></div>
+    <button class="nav-pill" onclick="go('dashboard')">Read Today ↗</button>
+  </nav>
+
+  <div class="home-hero">
+    <div class="hero-deco-num">06</div>
+    <div class="hero-kicker">Est. 2025 &nbsp;·&nbsp; Comics News</div>
+    <h1 class="hero-h1">News,<br>but <em>actually</em><br>interesting.</h1>
+    <p class="hero-body">
+      Real headlines. Zero fluff. We turn today's biggest stories into
+      comic strips you'll actually finish reading.
+    </p>
+    <div class="hero-actions">
+      <button class="btn-primary" onclick="go('dashboard')">Open Today's Edition</button>
+      <button class="btn-secondary" onclick="go('dashboard')">See all topics →</button>
+    </div>
+  </div>
+
+  <!-- scrolling ticker -->
+  <div class="ticker">
+    <div class="ticker-inner">
+      ENTERTAINMENT &nbsp;·&nbsp; WAR &amp; CONFLICT &nbsp;·&nbsp;
+      ENVIRONMENT &nbsp;·&nbsp; POLITICS &nbsp;·&nbsp;
+      SPORTS &nbsp;·&nbsp; ECONOMY &nbsp;·&nbsp;
+      ENTERTAINMENT &nbsp;·&nbsp; WAR &amp; CONFLICT &nbsp;·&nbsp;
+      ENVIRONMENT &nbsp;·&nbsp; POLITICS &nbsp;·&nbsp;
+      SPORTS &nbsp;·&nbsp; ECONOMY &nbsp;·&nbsp;
+    </div>
+  </div>
+
+  <!-- 3-column feature row -->
+  <div class="features-row">
+    <div class="feat-cell">
+      <div class="feat-num">01</div>
+      <div class="feat-title">6 Topics</div>
+      <div class="feat-desc">From cricket wins to economic shifts — we've got today covered.</div>
+      <div class="feat-accent">🗂️</div>
+    </div>
+    <div class="feat-cell">
+      <div class="feat-num">02</div>
+      <div class="feat-title">Under 60 sec</div>
+      <div class="feat-desc">One comic. One story. Fully informed in the time it takes to sip chai.</div>
+      <div class="feat-accent">⚡</div>
+    </div>
+    <div class="feat-cell">
+      <div class="feat-num">03</div>
+      <div class="feat-title">No boring walls of text</div>
+      <div class="feat-desc">Visual storytelling designed for how Gen Z actually consumes information.</div>
+      <div class="feat-accent">🎨</div>
+    </div>
+  </div>
+
+  <!-- bottom CTA -->
+  <div class="cta-strip">
+    <div class="cta-strip-text">Ready to get <em>informed</em>?</div>
+    <button class="btn-primary" onclick="go('dashboard')"
+      style="background:var(--ink);border-color:var(--ink)">
+      Let's go →
+    </button>
+  </div>
+</div>
+
+<!-- ══ DASHBOARD ══════════════════════════════════════ -->
+<div class="page" id="dashboard-page">
+  <nav class="nav">
+    <button class="nav-back" onclick="go('home')">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M10 3L5 8l5 5"/>
+      </svg>
+      Home
+    </button>
+    <div class="nav-logo" style="margin-left:16px">blabber<span></span></div>
+    <div class="nav-pill" style="cursor:default" id="dash-date-pill">Today</div>
+  </nav>
+
+  <div class="dash-top">
+    <div class="dash-label">Today's Edition</div>
+    <h2 class="dash-h2">Pick your<br><em>story.</em></h2>
+    <div class="dash-sub">
+      Tap a topic to read
+      <span>→ comic inside</span>
+    </div>
+  </div>
+
+  <div class="topics">
+
+    <div class="topic-card tc-entertainment" onclick="go('comic','entertainment')">
+      <div class="tc-num">01 / Entertainment</div>
+      <div class="tc-name">Asha Bhosle's Health Scare</div>
+      <div class="tc-desc">A nation holds its breath as India's legendary singer is hospitalised. Fans gather, prayers rise.</div>
+      <div class="tc-footer">
+        <div class="tc-tag">Bollywood</div>
+        <div class="tc-arrow">→</div>
+      </div>
+    </div>
+
+    <div class="topic-card tc-war" onclick="go('comic','war')">
+      <div class="tc-num">02 / War</div>
+      <div class="tc-name">US–Iran: The Standoff</div>
+      <div class="tc-desc">Drone attacks, cyber warfare, Hormuz threats — the dangerous balance explained in panels.</div>
+      <div class="tc-footer">
+        <div class="tc-tag">Geopolitics</div>
+        <div class="tc-arrow">→</div>
+      </div>
+    </div>
+
+    <div class="topic-card tc-environment" onclick="go('comic','environment')">
+      <div class="tc-num">03 / Environment</div>
+      <div class="tc-name">Heatwave — Day 4</div>
+      <div class="tc-desc">Record highs. Crop risk. Livestock suffering. 3 more days of heat. Here's what's at stake.</div>
+      <div class="tc-footer">
+        <div class="tc-tag">Climate Alert</div>
+        <div class="tc-arrow">→</div>
+      </div>
+    </div>
+
+    <div class="topic-card tc-politics" onclick="go('comic','politics')">
+      <div class="tc-num">04 / Politics</div>
+      <div class="tc-name">816 Seats &amp; 33% for Women</div>
+      <div class="tc-desc">The 2026 Constitutional Amendment Bill reshapes Parliament. A historic leap forward.</div>
+      <div class="tc-footer">
+        <div class="tc-tag">Lok Sabha</div>
+        <div class="tc-arrow">→</div>
+      </div>
+    </div>
+
+    <div class="topic-card tc-sports" onclick="go('comic','sports')">
+      <div class="tc-num">05 / Sports</div>
+      <div class="tc-name">India Women Dominate SA</div>
+      <div class="tc-desc">Smriti Mandhana's twin centuries. Radha Yadav's 10 wickets. History made in Bengaluru.</div>
+      <div class="tc-footer">
+        <div class="tc-tag">Cricket</div>
+        <div class="tc-arrow">→</div>
+      </div>
+    </div>
+
+    <div class="topic-card tc-economy" onclick="go('comic','economy')">
+      <div class="tc-num">06 / Economy</div>
+      <div class="tc-name">India's Reality Check</div>
+      <div class="tc-desc">From 4th to 6th largest economy. $5T target pushed. But exports hit a record. The full picture.</div>
+      <div class="tc-footer">
+        <div class="tc-tag">Finance</div>
+        <div class="tc-arrow">→</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══ COMIC PAGE ══════════════════════════════════════ -->
+<div class="page" id="comic-page">
+  <nav class="nav">
+    <button class="nav-back" onclick="go('dashboard')">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M10 3L5 8l5 5"/>
+      </svg>
+      Back
+    </button>
+    <div class="nav-logo" style="color:var(--yellow)">
+      blabber<span style="background:var(--red)"></span>
+    </div>
+    <button class="comic-share-btn" onclick="alert('Share coming soon!')">Share ↗</button>
+  </nav>
+
+  <div class="comic-stage">
+    <div class="comic-meta">
+      <div class="comic-category" id="comic-cat">Entertainment</div>
+      <div class="comic-date" id="comic-date-lbl"></div>
+    </div>
+    <div class="comic-frame">
+      <img id="comic-img" src="" alt="Comic Strip">
+    </div>
+    <div class="comic-reactions">
+      <button class="rxn" onclick="rxn(this)">🔥 Fire</button>
+      <button class="rxn" onclick="rxn(this)">😮 Woah</button>
+      <button class="rxn" onclick="rxn(this)">❤️ Love it</button>
+      <button class="rxn" onclick="rxn(this)">🤯 Mind blown</button>
+    </div>
+  </div>
+</div>
+
+<!-- Scripts -->
+<script src="js/app.js"></script>
+
+</body>
+</html>
